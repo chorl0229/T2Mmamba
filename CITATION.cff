@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the conference paper below."
+type: software
+title: "T2M Mamba: Motion Periodicity-Saliency Coupling Approach for Stable Text-Driven Motion Generation — Code"
+license: MIT
+authors:
+  - family-names: "Zhan"
+    given-names: "Xingzu"
+  - family-names: "Xie"
+    given-names: "Chen"
+  - family-names: "Chen"
+    given-names: "Honghang"
+  - family-names: "Lin"
+    given-names: "Yixun"
+  - family-names: "Mai"
+    given-names: "Xiaochun"
+preferred-citation:
+  type: conference-paper
+  title: "T2M Mamba: Motion Periodicity-Saliency Coupling Approach for Stable Text-Driven Motion Generation"
+  authors:
+    - family-names: "Zhan"
+      given-names: "Xingzu"
+    - family-names: "Xie"
+      given-names: "Chen"
+    - family-names: "Chen"
+      given-names: "Honghang"
+    - family-names: "Lin"
+      given-names: "Yixun"
+    - family-names: "Mai"
+      given-names: "Xiaochun"
+  collection-title: "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+  year: 2026
+  url: "https://arxiv.org/abs/2602.01352"
+  doi: "10.1109/ICRA57385.2026.11696326"
+repository-code: "https://github.com/chorl0229/T2Mmamba"

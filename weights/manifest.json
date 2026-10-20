@@ -1,0 +1,74 @@
+{
+  "method": "T2Mmamba",
+  "status": "local_inference_exports",
+  "artifacts": [
+    {
+      "file": "checkpoints/t2m/t2m_condunet1d/model/latest.tar",
+      "bytes": 512521341,
+      "sha256": "d7e873062eca9ab0d0bbea7b52052bfc24d77cfe6fc30ea1ea8e191eb5e53834",
+      "source_sha256": "63a7bb093b1f876c7aaade5d7644691376c2e1530de4b11417c9a7277fc3645a",
+      "dataset": "t2m",
+      "selection": "model_ema",
+      "total_it": 300272,
+      "input_dim": 263,
+      "state_tensors": 535,
+      "optimizer_included": false,
+      "license": "MIT",
+      "benchmark_reproduced": false,
+      "download_url": null,
+      "strict_state_load": "passed",
+      "support_files": [
+        {
+          "file": "checkpoints/t2m/t2m_condunet1d/opt.txt",
+          "bytes": 654,
+          "sha256": "e6cdbfbcb11d3fdaa72dabdf0567200cb695fdd9f481e9dadd1a397d211dfc2d"
+        },
+        {
+          "file": "checkpoints/t2m/t2m_condunet1d/meta/mean.npy",
+          "bytes": 2232,
+          "sha256": "0bdb5ba69a3a9e34d71990db15bc535ebc024c8d95ddb5574196f96058faa7d3"
+        },
+        {
+          "file": "checkpoints/t2m/t2m_condunet1d/meta/std.npy",
+          "bytes": 2232,
+          "sha256": "487855309295f986d08e96d65e415fb6b2a94211ac34ce444007e84cba8f33bb"
+        }
+      ],
+      "tensor_values_verified": true
+    },
+    {
+      "file": "checkpoints/kit/kit_condunet1d/model/latest.tar",
+      "bytes": 512472125,
+      "sha256": "99174f02130d9fec2035d55be2af8c42a4ab481af63d0531931bc03092acaa32",
+      "source_sha256": "6f1d4e9c7a26ff6ed93d69c9cda70901498c780865a06eeba15fe9c4d2f33f04",
+      "dataset": "kit",
+      "selection": "model_ema",
+      "total_it": 140012,
+      "input_dim": 251,
+      "state_tensors": 535,
+      "optimizer_included": false,
+      "license": "MIT",
+      "benchmark_reproduced": false,
+      "download_url": null,
+      "strict_state_load": "passed",
+      "support_files": [
+        {
+          "file": "checkpoints/kit/kit_condunet1d/opt.txt",
+          "bytes": 650,
+          "sha256": "c9c7430b83651b3baad3f5df305bf4d050aa1b5c5e89d92032678b7a9aae18d4"
+        },
+        {
+          "file": "checkpoints/kit/kit_condunet1d/meta/mean.npy",
+          "bytes": 2136,
+          "sha256": "9e23fac51db2215ab5666324226be48f27efd6a6e7b22ebd17c28e0f056a7c22"
+        },
+        {
+          "file": "checkpoints/kit/kit_condunet1d/meta/std.npy",
+          "bytes": 2136,
+          "sha256": "3443cd5b0ba0448035eaeb0564092282293049b927bdcdc86956be9e9f4cac20"
+        }
+      ],
+      "tensor_values_verified": true
+    }
+  ]
+}

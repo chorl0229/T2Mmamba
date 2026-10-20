@@ -1,0 +1,23 @@
+{
+  "python": "3.9.21",
+  "torch": "2.0.1+cu118",
+  "cuda_available": false,
+  "results": [
+    {
+      "dataset": "t2m",
+      "tensor_values_and_dtypes_identical_to_source_ema": true,
+      "strict_load": "passed",
+      "state_entries": 535,
+      "trainable_parameters": 37169171,
+      "iteration": 300272
+    },
+    {
+      "dataset": "kit",
+      "tensor_values_and_dtypes_identical_to_source_ema": true,
+      "strict_load": "passed",
+      "state_entries": 535,
+      "trainable_parameters": 37156871,
+      "iteration": 140012
+    }
+  ]
+}

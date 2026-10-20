@@ -1,0 +1,39 @@
+{
+  "name": "T2M Mamba",
+  "title": "T2M Mamba: Motion Periodicity-Saliency Coupling Approach for Stable Text-Driven Motion Generation",
+  "authors": [
+    {
+      "given": "Xingzu",
+      "family": "Zhan"
+    },
+    {
+      "given": "Chen",
+      "family": "Xie"
+    },
+    {
+      "given": "Honghang",
+      "family": "Chen"
+    },
+    {
+      "given": "Yixun",
+      "family": "Lin"
+    },
+    {
+      "given": "Xiaochun",
+      "family": "Mai"
+    }
+  ],
+  "venue": "ICRA 2026",
+  "booktitle": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
+  "year": 2026,
+  "status": "published",
+  "arxiv": "2602.01352",
+  "doi": "10.1109/ICRA57385.2026.11696326",
+  "bibtex_key": "zhan2026t2mmamba",
+  "verified_on": "2026-10-20",
+  "evidence": [
+    "https://arxiv.org/abs/2602.01352",
+    "https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_ContentListWeb_4.html"
+  ],
+  "repository_url": "https://github.com/chorl0229/T2Mmamba"
+}
