@@ -19,7 +19,7 @@ T2M Mamba couples motion periodicity with keyframe saliency in a diffusion denoi
 2. Check [artifact availability](weights/README.md) and prepare the inputs for your task.
 3. Run the example below, or follow the dataset-specific commands in the [usage guide](docs/USAGE.md).
 
-**Pretrained models:** HumanML3D and KIT-ML EMA exports have recorded strict-loading and checksum checks. Public downloads are pending; obtain the weight archive before using the generation command. CUDA generation and benchmark scores have not been revalidated for this release.
+**Pretrained models:** download the HumanML3D and KIT-ML EMA checkpoints from [GitHub Releases](https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1) and follow the [download, checksum, and extraction instructions](weights/README.md). Both exports have recorded strict-loading and checksum checks. CUDA generation and benchmark scores have not been revalidated for this release.
 
 ```bash
 python tools/verify_weights.py

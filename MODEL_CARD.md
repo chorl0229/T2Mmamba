@@ -15,14 +15,14 @@ Current maintenance checks: [validation](docs/MAINTENANCE_VALIDATION.md).
 
 A text-conditioned diffusion model for research on 3D human motion synthesis and animation. Inputs are English text prompts and requested lengths. Outputs use HumanML3D (263 features, 22 joints, 20 FPS) or KIT-ML (251 features, 21 joints, 12.5 FPS) representations. The release generation interface accepts 1–196 frames.
 
-## Available local weights
+## Available pretrained weights
 
 | Dataset | Selected state | Stored iteration | Entries | Export size |
 | --- | --- | --- | --- | --- |
 | HumanML3D | EMA | 300272 | 535 | 512,521,341 bytes |
 | KIT-ML | EMA | 140012 | 535 | 512,472,125 bytes |
 
-Exact source/export hashes are in `weights/manifest.json`. The export preserves tensor values, keeps the frozen CLIP weights, and removes optimizer/non-selected model states. It is an inference artifact, not an exact-resume training checkpoint. The local export is stored under `checkpoints/`.
+Exact source/export hashes are in `weights/manifest.json`. The export preserves tensor values, keeps the frozen CLIP weights, and removes optimizer/non-selected model states. It is an inference artifact, not an exact-resume training checkpoint. Download [the inference-weight archive](https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1) and extract it to restore the files under `checkpoints/`.
 
 ## Evaluation status
 
@@ -34,4 +34,4 @@ Outputs are synthesized motion features, not validated physical robot trajectori
 
 ## License and hosting
 
-Author-owned weights use MIT, as requested by the author. Frozen CLIP and other upstream components retain their terms. Datasets and evaluator assets are separate. No public hosting URL has been assigned or uploaded during this preparation.
+Author-owned weights use MIT, as requested by the author. Frozen CLIP and other upstream components retain their terms. Datasets and evaluator assets are separate. The HumanML3D and KIT-ML inference exports are hosted in [GitHub Releases](https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1).

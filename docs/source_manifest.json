@@ -59,14 +59,14 @@
     {
       "path": "MODEL_CARD.md",
       "source": "Added during release preparation",
-      "release_sha256": "9423e87e33de3ec5183a815fdbf28878b3a981e202ff7f7da9c5973445154083",
-      "bytes": 2198
+      "release_sha256": "ab48c4f211eb1ea4e74978f2ff76c9cdfe859942cc32dfadead2cb8b9491ec61",
+      "bytes": 2377
     },
     {
       "path": "README.md",
       "source": "Added during release preparation",
-      "release_sha256": "2050dbaac2f216909df4960730ab329e028e3683cb9abeb83dff66cf38243c31",
-      "bytes": 4598
+      "release_sha256": "9f4b2f3f1c405e5b8d8c5a5768641b7617158ee1ce8ccbcf96f11c733c90b646",
+      "bytes": 4706
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -133,8 +133,8 @@
     {
       "path": "docs/RELEASE.md",
       "source": "Added during release preparation",
-      "release_sha256": "424d92d49047747ffb3398cfa6cc09a397af82ff2ec77ce458449f871243b166",
-      "bytes": 2817
+      "release_sha256": "a618b303c6a1a4f0839f9c06d9e294c8729c0248ea9ab4e83b69e7ca8ff9e71a",
+      "bytes": 3060
     },
     {
       "path": "docs/RELEASE_REPORT.md",
@@ -157,8 +157,8 @@
     {
       "path": "docs/USAGE.md",
       "source": "Added during release preparation",
-      "release_sha256": "534abb47871969cc9988ddd4d74148f791d749689344f76b6a7ed7b1854054da",
-      "bytes": 3072
+      "release_sha256": "99bfcbdc2322d4420de035e7cb310f9aba69ce7b391946f1d396442e5c02991b",
+      "bytes": 3234
     },
     {
       "path": "docs/VALIDATION.md",
@@ -973,14 +973,14 @@
     {
       "path": "weights/README.md",
       "source": "Added during release preparation",
-      "release_sha256": "c772ba687000ef47e21c1e2c80d6d4015aedf8049a3711866b066e1ec0e98e51",
-      "bytes": 669
+      "release_sha256": "0e6bd2236b445296e3588f9a4116eb1f2e9087cf141ffe51274c8b202cbe3551",
+      "bytes": 2420
     },
     {
       "path": "weights/manifest.json",
       "source": "Added during release preparation",
-      "release_sha256": "777176db339ddde3266a40118b5a1780492384efd965e009d7c0b1d0bdad49e6",
-      "bytes": 2553
+      "release_sha256": "57a27744b3e07a4e8291fd6e5ffd0b7d2a7135e2814fc39e9bdb22dbe5941669",
+      "bytes": 3209
     }
   ],
   "excluded_after_initial_selection": []

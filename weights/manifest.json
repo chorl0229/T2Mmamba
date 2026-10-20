@@ -1,6 +1,6 @@
 {
   "method": "T2Mmamba",
-  "status": "local_inference_exports",
+  "status": "published_inference_exports",
   "artifacts": [
     {
       "file": "checkpoints/t2m/t2m_condunet1d/model/latest.tar",
@@ -15,7 +15,7 @@
       "optimizer_included": false,
       "license": "MIT",
       "benchmark_reproduced": false,
-      "download_url": null,
+      "download_url": "https://github.com/chorl0229/T2Mmamba/releases/download/weights-v1/T2Mmamba-weights.tar.gz",
       "strict_state_load": "passed",
       "support_files": [
         {
@@ -34,7 +34,9 @@
           "sha256": "487855309295f986d08e96d65e415fb6b2a94211ac34ce444007e84cba8f33bb"
         }
       ],
-      "tensor_values_verified": true
+      "tensor_values_verified": true,
+      "download_format": "tar.gz",
+      "archive_member": "checkpoints/t2m/t2m_condunet1d/model/latest.tar"
     },
     {
       "file": "checkpoints/kit/kit_condunet1d/model/latest.tar",
@@ -49,7 +51,7 @@
       "optimizer_included": false,
       "license": "MIT",
       "benchmark_reproduced": false,
-      "download_url": null,
+      "download_url": "https://github.com/chorl0229/T2Mmamba/releases/download/weights-v1/T2Mmamba-weights.tar.gz",
       "strict_state_load": "passed",
       "support_files": [
         {
@@ -68,7 +70,13 @@
           "sha256": "3443cd5b0ba0448035eaeb0564092282293049b927bdcdc86956be9e9f4cac20"
         }
       ],
-      "tensor_values_verified": true
+      "tensor_values_verified": true,
+      "download_format": "tar.gz",
+      "archive_member": "checkpoints/kit/kit_condunet1d/model/latest.tar"
     }
-  ]
+  ],
+  "release_tag": "weights-v1",
+  "release_url": "https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1",
+  "download_url": "https://github.com/chorl0229/T2Mmamba/releases/download/weights-v1/T2Mmamba-weights.tar.gz",
+  "download_format": "tar.gz"
 }

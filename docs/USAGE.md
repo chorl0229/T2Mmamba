@@ -6,7 +6,7 @@ Run all commands from the repository root.
 
 ## Weights and generation
 
-See [model card](../MODEL_CARD.md) and [weight manifest](../weights/manifest.json). Extract the separately prepared weight archive into this repository:
+Download [the weights-v1 release](https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1) and follow the [download and checksum instructions](../weights/README.md). See the [model card](../MODEL_CARD.md) and [weight manifest](../weights/manifest.json). Extract the archive at the repository root to obtain:
 
 ```text
 checkpoints/
@@ -14,7 +14,7 @@ checkpoints/
   kit/kit_condunet1d/{opt.txt,meta/mean.npy,meta/std.npy,model/latest.tar}
 ```
 
-Public pretrained-weight download URLs have not been assigned. If you have the separately provided weight archive, extract it into the layout above before running generation.
+Text-prompt generation requires the checkpoint, saved options, and normalization arrays above. It does not require downloading the raw training datasets or evaluator binaries.
 The release checkpoints contain selected EMA inference weights under `encoder`, including the frozen CLIP state; no CLIP download is needed for inference.
 They do not contain optimizer state and cannot resume the original optimizer trajectory.
 

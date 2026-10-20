@@ -14,7 +14,7 @@ This repository is self-contained, including its own `.git`, documentation, tool
 
 Rebuild from this repository's root with `python tools/prepare_archives.py`. The script refreshes `docs/source_manifest.json`, verifies all declared weights and support files, and writes only this method's packages. The checkpoint files listed in `weights/manifest.json` must be present. Review and stage the refreshed source manifest with the source changes. Verify archive checksums with `sha256sum --check SHA256SUMS` inside `release_bundles/`.
 
-See [release report](RELEASE_REPORT.md) for this method's preparation and validation findings.
+The initial inference weights are published as [weights-v1](https://github.com/chorl0229/T2Mmamba/releases/tag/weights-v1), together with a source snapshot and an archive SHA-256 file. The release tag identifies the matching source revision. See [release report](RELEASE_REPORT.md) for the historical preparation and validation findings.
 
 ## Ongoing maintenance
 
