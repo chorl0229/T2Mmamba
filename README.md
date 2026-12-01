@@ -72,19 +72,17 @@ CPU checks do not validate CUDA kernels or benchmark scores.
 
 ## Citation
 
-If you use this work, please cite the conference paper.
-[CITATION.cff](CITATION.cff) supports GitHub's citation UI; [CITATION.bib](CITATION.bib)
-provides a downloadable BibTeX entry.
+If you use this work, please cite the arXiv version.
+[CITATION.bib](CITATION.bib) provides the arXiv BibTeX entry.
+[CITATION.cff](CITATION.cff) supplies the conference record for GitHub's citation button.
 
 <!-- BEGIN GENERATED CITATION -->
 ```bibtex
-@inproceedings{zhan2026t2mmamba,
-  title = {T2M Mamba: Motion Periodicity-Saliency Coupling Approach for Stable Text-Driven Motion Generation},
-  author = {Zhan, Xingzu and Xie, Chen and Chen, Honghang and Lin, Yixun and Mai, Xiaochun},
-  booktitle = {2026 IEEE International Conference on Robotics and Automation (ICRA)},
-  year = {2026},
-  url = {https://arxiv.org/abs/2602.01352},
-  doi = {10.1109/ICRA57385.2026.11696326}
+@article{zhan2026t2m,
+  title={T2M Mamba: Motion Periodicity-Saliency Coupling Approach for Stable Text-Driven Motion Generation},
+  author={Zhan, Xingzu and Xie, Chen and Chen, Honghang and Lin, Yixun and Mai, Xiaochun},
+  journal={arXiv preprint arXiv:2602.01352},
+  year={2026}
 }
 ```
 <!-- END GENERATED CITATION -->

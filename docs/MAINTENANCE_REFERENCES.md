@@ -13,7 +13,7 @@ Reviewed on 2026-10-20. These are design references, not additional dependencies
 
 The README introduces the accepted paper, gives a short working path, and links to detailed guides. Availability of code, pretrained weights, and reproduced metrics are separate facts. An acceptance announcement does not imply that a checkpoint has been released or tested.
 
-Keep title, ordered authors, venue, year, publication status, and verified URLs in `docs/publication.json`. `tools/sync_publication.py` generates the CFF, BibTeX, and README paper header and citation block. The arXiv DOI is not a proceedings DOI; an absent proceedings DOI remains absent.
+Keep title, ordered authors, venue, year, publication status, arXiv id, primary class, and verified URLs in `docs/publication.json`. `tools/sync_publication.py` generates the CFF, BibTeX, and README paper header and citation block. The BibTeX entry is an arXiv preprint article: `@article` with `journal={arXiv preprint arXiv:...}`. An `arxiv_bib` object supplies a preprint title, author list, or year when that record differs from the conference metadata. `CITATION.cff` keeps `preferred-citation` as the conference paper. A proceedings DOI is recorded only when the publisher record supplies one.
 
 Keep experimental implementations and checkpoint keys stable during documentation and tooling refactors. The two repositories intentionally retain separate custom Mamba backends and environments. Detailed source discrepancies remain in `SOURCE_AUDIT.md` and `ARCHITECTURE.md`.
 

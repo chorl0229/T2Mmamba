@@ -28,11 +28,13 @@
   "year": 2026,
   "status": "published",
   "arxiv": "2602.01352",
+  "primary_class": "cs.CV",
   "doi": "10.1109/ICRA57385.2026.11696326",
-  "bibtex_key": "zhan2026t2mmamba",
-  "verified_on": "2026-10-20",
+  "bibtex_key": "zhan2026t2m",
+  "verified_on": "2026-12-02",
   "evidence": [
     "https://arxiv.org/abs/2602.01352",
+    "https://arxiv.org/bibtex/2602.01352",
     "https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_ContentListWeb_4.html"
   ],
   "repository_url": "https://github.com/chorl0229/T2Mmamba"

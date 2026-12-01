@@ -35,8 +35,8 @@
     {
       "path": "CITATION.bib",
       "source": "Added during release preparation",
-      "release_sha256": "7a7e4ebf521e2b4394cf4a2cc07176e2a127c6666ad065b7e165ecc0acc1bc9c",
-      "bytes": 428
+      "release_sha256": "ab35ebcec76c30d202d2486cc7881b7b0211e0925e37394703e3410bd9e49c0b",
+      "bytes": 283
     },
     {
       "path": "CITATION.cff",
@@ -65,8 +65,8 @@
     {
       "path": "README.md",
       "source": "Added during release preparation",
-      "release_sha256": "9f4b2f3f1c405e5b8d8c5a5768641b7617158ee1ce8ccbcf96f11c733c90b646",
-      "bytes": 4706
+      "release_sha256": "bfe585b9441055577d5ffd722da9913b726b5f8f71dd10f3cda810b74b07af27",
+      "bytes": 4583
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -121,8 +121,8 @@
     {
       "path": "docs/MAINTENANCE_REFERENCES.md",
       "source": "Added during release preparation",
-      "release_sha256": "a626d15e16ca0bb31198b835fb7280a2c2a96c6a55202c0fbb5a1d55f812f501",
-      "bytes": 2537
+      "release_sha256": "a0c3883bc248f55f6371a87449e7fa3342f2014da9bded11ae8199cb248cd6de",
+      "bytes": 2848
     },
     {
       "path": "docs/MAINTENANCE_VALIDATION.md",
@@ -181,8 +181,8 @@
     {
       "path": "docs/publication.json",
       "source": "Added during release preparation",
-      "release_sha256": "fe43aab57c5a4fe592e99e4a69064544ca832b1cd2516bfc3b9414fb01007a5b",
-      "bytes": 970
+      "release_sha256": "509ae109a4d77b78c498733b19992b367dea5c36f3dac36cf4475bd906200a24",
+      "bytes": 1036
     },
     {
       "path": "eval/__init__.py",
@@ -383,8 +383,8 @@
     {
       "path": "tests/test_maintenance.py",
       "source": "Added during release preparation",
-      "release_sha256": "b3f290d5a59bef91ed4d0032ec74f22af44b598ae2d2567ad0a5e3048b00613c",
-      "bytes": 6620
+      "release_sha256": "01c526a8b198ad118005766dcf85868d4b7b89e72ef5068019d682a9a27b5a13",
+      "bytes": 6981
     },
     {
       "path": "third_party/CLIP_LICENSE",
@@ -851,8 +851,8 @@
     {
       "path": "tools/sync_publication.py",
       "source": "Added during release preparation",
-      "release_sha256": "10a701b061e827754ceacd7e84da0ba94651be5e5ca62996d878edfbc9c9a056",
-      "bytes": 5106
+      "release_sha256": "595d8ca646a65ad67a97688fc799175616e11972ab1e3f51772847a852a94962",
+      "bytes": 5151
     },
     {
       "path": "tools/validate_checkpoint.py",

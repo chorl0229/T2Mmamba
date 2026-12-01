@@ -25,6 +25,7 @@ class MaintenanceTests(unittest.TestCase):
                 "title": "An accepted paper",
                 "authors": [{"given": "Ada", "family": "Lovelace"}],
                 "arxiv": "2601.00001",
+                "primary_class": "cs.LG",
                 "year": 2026,
                 "venue": "Example 2026",
                 "booktitle": "Example Conference",
@@ -41,8 +42,14 @@ class MaintenanceTests(unittest.TestCase):
             self.assertEqual(synchronize(root, check=True), ["CITATION.bib"])
             self.assertEqual(citation.read_text(), "stale\n")
             synchronize(root)
-            self.assertIn("Accepted at Example 2026", citation.read_text())
-            self.assertNotIn("doi:", (root / "CITATION.cff").read_text())
+            citation_text = citation.read_text()
+            self.assertIn("@article{example2026,", citation_text)
+            self.assertIn("journal={arXiv preprint arXiv:2601.00001}", citation_text)
+            self.assertIn("year={2026}", citation_text)
+            cff = (root / "CITATION.cff").read_text()
+            self.assertIn("Accepted at Example 2026", cff)
+            self.assertIn("type: conference-paper", cff)
+            self.assertNotIn("doi:", cff)
             paper["authors"].append({"given": "Grace", "family": "Hopper"})
             (root / "docs/publication.json").write_text(json.dumps(paper))
             self.assertEqual(

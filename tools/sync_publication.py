@@ -28,7 +28,7 @@ def render_header(paper):
 
 
 def render(paper):
-    """Keep GitHub's preferred paper citation and BibTeX in agreement."""
+    """Write the conference CFF and the arXiv preprint BibTeX entry."""
     quote = lambda value: json.dumps(value, ensure_ascii=False)
     authors = "\n".join(
         f"  - family-names: {quote(author['family'])}\n    given-names: {quote(author['given'])}"
@@ -56,24 +56,22 @@ def render(paper):
         cff += f"  notes: {quote('Accepted at ' + paper['venue'])}\n"
     if paper.get("repository_url"):
         cff += f"repository-code: {quote(paper['repository_url'])}\n"
+    citation = paper.get("arxiv_bib") or {}
+    bib_authors = citation.get("authors", paper["authors"])
     author_text = " and ".join(
-        f"{author['family']}, {author['given']}" for author in paper["authors"]
+        f"{author['family']}, {author['given']}" for author in bib_authors
     )
-    fields = {
-        "title": paper["title"],
-        "author": author_text,
-        "booktitle": paper["booktitle"],
-        "year": str(paper["year"]),
-        "url": url,
-    }
-    if paper.get("doi"):
-        fields["doi"] = paper["doi"]
-    if paper["status"] == "accepted":
-        fields["note"] = f"Accepted at {paper['venue']}"
+    bib_key = citation.get("key", paper["bibtex_key"])
+    bib_title = citation.get("title", paper["title"])
+    bib_year = citation.get("year", paper["year"])
+    bib_arxiv = citation.get("arxiv", paper["arxiv"])
     bib = (
-        f"@inproceedings{{{paper['bibtex_key']},\n"
-        + ",\n".join(f"  {key} = {{{value}}}" for key, value in fields.items())
-        + "\n}\n"
+        f"@article{{{bib_key},\n"
+        f"  title={{{bib_title}}},\n"
+        f"  author={{{author_text}}},\n"
+        f"  journal={{arXiv preprint arXiv:{bib_arxiv}}},\n"
+        f"  year={{{bib_year}}}\n"
+        "}\n"
     )
     return cff, bib
 
